@@ -1,0 +1,133 @@
+Privacy Policy - DXF Exporter for Fusion 360
+
+Privacy Policy
+
+DXF Exporter for Fusion 360
+
+Last Updated: November 25, 2025
+
+1. Introduction
+
+This Privacy Policy describes how the DXF Exporter add-in for Autodesk
+Fusion 360 ("the App", "we", "our") handles data. We are committed to
+protecting your privacy and being transparent about our data practices.
+
+2. Data Collection
+
+The App does NOT collect, store, transmit, or process any personal data
+or user information.
+
+Specifically:
+
+-   No user account information is collected
+-   No design files or CAD data are transmitted outside your local
+    machine
+-   No usage statistics or analytics are collected
+-   No personal information (name, email, location, etc.) is collected
+-   No cookies or tracking technologies are used
+-   No third-party analytics services are integrated
+
+3. How the App Works
+
+The App operates entirely locally on your computer:
+
+-   It reads selected faces from your active Fusion 360 design
+-   It creates DXF files and saves them to your chosen local folder
+-   All processing happens on your machine within Fusion 360
+-   No data leaves your computer
+-   No internet connection is required or used
+
+4. Data Storage
+
+The only data stored is:
+
+-   DXF files: Exported to your specified folder on your local computer
+-   App settings: User preferences (such as default export folder) may
+    be stored locally by Fusion 360 on your machine
+
+All data remains under your complete control on your local system.
+
+5. Third-Party Data Sharing
+
+No data is shared with any third parties.
+
+The App does not:
+
+-   Communicate with external servers
+-   Use third-party services or SDKs
+-   Share data with advertisers or analytics providers
+-   Transmit information to the developer or any other entity
+
+6. Data Retention and Deletion
+
+Since no data is collected or stored by the App (beyond local DXF files
+you create):
+
+-   DXF files you export are stored on your computer and can be deleted
+    by you at any time
+-   Uninstalling the App from Fusion 360 removes the add-in completely
+-   No residual data about your usage remains after uninstallation
+
+7. User Rights and Control
+
+You have complete control over:
+
+-   Which faces you choose to export
+-   Where DXF files are saved on your system
+-   When to delete exported files
+-   Whether to use or uninstall the App
+
+8. Children's Privacy
+
+The App does not collect any data from users of any age, including
+children under 13. As no personal information is collected, COPPA
+(Children's Online Privacy Protection Act) does not apply.
+
+9. Security
+
+Since the App operates entirely locally and does not collect or transmit
+any data, there are no data transmission security concerns. Your design
+files and exported DXF files are protected by your computer's security
+measures and Fusion 360's built-in security.
+
+10. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify
+users of any material changes by:
+
+-   Updating the "Last Updated" date at the top of this policy
+-   Posting the updated policy on this page
+-   Notifying users through the Autodesk App Store if significant
+    changes occur
+
+11. Autodesk Platform
+
+This App is distributed through the Autodesk App Store and runs within
+Autodesk Fusion 360. Please note:
+
+-   Autodesk may collect usage data about apps through their platform
+-   Autodesk's privacy practices are governed by their own privacy
+    policy
+-   This privacy policy covers only the DXF Exporter App itself
+-   For information about Autodesk's data practices, please see:
+    https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement
+
+12. Legal Basis for Processing (GDPR)
+
+For users in the European Union: Since we do not collect or process any
+personal data, GDPR data processing requirements do not apply to the
+App's operations.
+
+13. Contact Information
+
+If you have any questions or concerns about this Privacy Policy or the
+App, please contact:
+
+Lukáš Fotr Email: fotr.osobni@gmail.com
+
+Summary
+
+In simple terms: The DXF Exporter App does not collect, store, or share
+any of your data. It works entirely on your computer, creating DXF files
+only where you choose to save them. Your privacy is fully protected
+because we simply don't have access to any of your information.
